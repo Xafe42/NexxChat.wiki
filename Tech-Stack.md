@@ -4,7 +4,7 @@ Der folgende Technologie-Stack wurde für NexxChat gewählt, um die Realtime- un
 
 | Komponente | Technologie | Anmerkung |
 | :--- | :--- | :--- |
-| **Frontend (Mobile/Web)** | **React Native** (Android priorisiert) | Cross-Plattform-Entwicklung mit JavaScript/TypeScript. |
+| **Frontend (Mobile/Web)** | **React Native** (Android priorisiert) oder Flutter | Cross-Plattform-Entwicklung mit JavaScript/TypeScript. |
 | **Backend (Logik)** | **Node.js & Express** | Für die Implementierung spezifischer REST-APIs (z.B. für die MensaApp oder KI-Schnittstellen). |
 | **Datenbank & Realtime** | **Firebase** (Firestore / Realtime DB) | Backend-as-a-Service (BaaS) für Realtime-Synchronisation, Authentifizierung und Hosting. |
 | **Realtime-Layer** | **Firebase Realtime-Synchronisation** | Wird direkt über das Firebase SDK gelöst und ersetzt traditionelle WebSockets im Kern-Chat. |
