@@ -21,18 +21,18 @@ Der folgende Technologie-Stack wurde für NexxChat gewählt, um die Realtime- un
 | Technologie | Pro (Vorteile) 👍 | Contra (Nachteile) 👎 |
 | :--- | :--- | :--- |
 | **React Native** (Gewählt) | **Vertraute Sprache (JavaScript/TypeScript)**, große Community und etablierte Tools. | Kann Performance-Probleme bei sehr komplexen Animationen haben; Brücken zum nativen Code sind komplexer. |
-| **Flutter** (Alternative) | **Single-Codebase** und **konsistentes UI** auf allen Plattformen (hohe Geschwindigkeit, Hot Reload). Nutzt die moderne Sprache **Dart**. | Benötigt das Erlernen einer **neuen Sprache (Dart)**; kleinere Community und Ökosystem im Vergleich zu React Native. |
+| **Flutter** | **Single-Codebase** und **konsistentes UI** auf allen Plattformen (hohe Geschwindigkeit, Hot Reload). Nutzt die moderne Sprache **Dart**. | Benötigt das Erlernen einer **neuen Sprache (Dart)**; kleinere Community und Ökosystem im Vergleich zu React Native. |
 
 ### 2. Datenbank: Firebase vs. MongoDB
 
 | Technologie | Pro (Vorteile) 👍 | Contra (Nachteile) 👎 |
 | :--- | :--- | :--- |
 | **Firebase** (Gewählt) | **Eingebaute Realtime-Fähigkeit** (ideal für Chat); **Integrierte Services** (Auth, Storage) minimieren den Setup-Aufwand. | **Vendor Lock-in** an Google; Kann bei hohem Traffic/komplexen Queries teurer und unflexibler sein. |
-| **MongoDB + Socket.IO** (Alternative) | **Volle Kontrolle** über den Server; **Mächtigere Query-Fähigkeiten** für flexible/komplexe Datenstrukturen. | **Hoher Implementierungsaufwand** für die Realtime-Fähigkeit (Socket.IO muss manuell aufgesetzt werden). |
+| **MongoDB + Socket.IO**  | **Volle Kontrolle** über den Server; **Mächtigere Query-Fähigkeiten** für flexible/komplexe Datenstrukturen. | **Hoher Implementierungsaufwand** für die Realtime-Fähigkeit (Socket.IO muss manuell aufgesetzt werden). |
 
 ### 3. Backend-Framework: Express vs. NestJS
 
 | Technologie | Pro (Vorteile) 👍 | Contra (Nachteile) 👎 |
 | :--- | :--- | :--- |
 | **Express** (Gewählt) | **Minimalistisch** und flexibel; Standard in der Node.js-Welt; **Sehr schnell** für einfache API-Endpunkte. | Fehlende Struktur bei großen Projekten; Erfordert mehr manuelle Konfiguration (Middleware, Routing). |
-| **NestJS** (Alternative) | **Strukturiert** (Modular, nach Angular-Vorbild); Forciert **TypeScript** und ist skalierbarer für Microservices. | **Höhere Komplexität** und steilere Lernkurve für den Start. |
+| **NestJS** | **Strukturiert** (Modular, nach Angular-Vorbild); Forciert **TypeScript** und ist skalierbarer für Microservices. | **Höhere Komplexität** und steilere Lernkurve für den Start. |
