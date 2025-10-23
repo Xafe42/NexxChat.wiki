@@ -1,10 +1,10 @@
-Projektname
+**Projektname**
 NexxChat
 
-Projektbeschreibung
+**Projektbeschreibung**
 Mobile-First Kommunikations- und Social-Plattform. Entwicklung einer plattformübergreifenden Chat-Anwendung (Mobile/Android priorisiert) mit den Kernfunktionen Echtzeit-Text/Multimedia-Chat, KI-Unterstützung sowie umfangreichen Erweiterungen (Event-Planer, Forum, MensaApp usw).
 
-Teammitglieder:
+**Teammitglieder:**
 - Andrijan Berton	100697	anbe3574@bht-berlin.de
 - Nicolas Zeller	100583	nize3739@bht-berlin.de
 - Joel Preik	        101284	jopr7347@bht-berlin.de
