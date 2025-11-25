@@ -2,15 +2,11 @@
 title: Protokolle
 ---
 
+
 # :memo: Protokolle (chronologisch)
 
-## [31.10.2025](## 31.10.2025)
-## [Test](## Test)
-
-
-
-
-
+<details>
+<summary>31.10.2025</summary>
 ## 31.10.2025 
 
 ### Projektorganisation & Aktueller Stand
@@ -74,6 +70,4 @@ title: Protokolle
 - Team-Aufteilung für parallele Entwicklung planen
 - Developer Setup Dokumentation erstellen
 - Regelmäßige Builds alle 2 Wochen für Demos
-
-
-## Test
+</details>
