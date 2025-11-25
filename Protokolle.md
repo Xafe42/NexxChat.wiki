@@ -1,4 +1,6 @@
 ---
-title: ':memo: Protokolle'
+title: Protokolle
 ---
-# 31.10.2025
+# :memo: Zusammenfassung 
+
+## 31.10.2025
