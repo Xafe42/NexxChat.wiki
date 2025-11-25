@@ -1,4 +1,4 @@
-## Teammitglieder
+## :busts_in_silhouette: Teammitglieder
 
 | Name | Matrikelnummer | E-Mail-Adresse | Rolle |
 | :--- | :--- | :--- | :--- |
