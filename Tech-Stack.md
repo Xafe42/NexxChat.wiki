@@ -1,4 +1,4 @@
-## Tech-Stack (Definiert) 🛠️
+## ⚙️Tech-Stack (Definiert) 🛠️
 
 Der folgende Technologie-Stack wurde für NexxChat gewählt, um die Realtime- und Mobile-First-Anforderungen optimal zu erfüllen.
 
