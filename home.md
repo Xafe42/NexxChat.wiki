@@ -16,3 +16,7 @@ Mobile-First Kommunikations- und Social-Plattform. Entwicklung einer plattformü
 | Dustin Wongsurawat | 882673 | s75923@bht-berlin.de | Frontend |
 | Iskander Haddar | 106935 | isha1934@bht-berlin.de | Backend/Datenbank |
 | Huy Nam Nguyên | 102443 | hung8344@bht-berlin.de | Backend/Datenbank |
+
+## Protokolle
+
+**31.10.2025:**
