@@ -3,11 +3,11 @@ title: Protokolle
 ---
 
 
+
 # :memo: Protokolle (chronologisch)
 
 <details>
 <summary>31.10.2025</summary>
-## 31.10.2025 
 
 ### Projektorganisation & Aktueller Stand
 - Team: Andrea, Joel, Nico, Dustin, Iskander, Nam
