@@ -5,10 +5,10 @@ title: Protokolle
 
 
 
+
 # :memo: Protokolle (chronologisch)
 
 ---
-
 
 
 <details>
@@ -75,6 +75,72 @@ title: Protokolle
 - Team-Aufteilung für parallele Entwicklung planen
 - Developer Setup Dokumentation erstellen
 - Regelmäßige Builds alle 2 Wochen für Demos
+</details>
+
+---
+
+<details>
+<summary>07.11.2025</summary>
+
+### App-Demonstration & UX
+
+- Prototyp-Vorführung: Erste "App" (Tetris) wurde vorgeführt
+- App-Darstellung: Apps sollen sowohl im Vollbild als auch minimiert darstellbar sein
+- Integration: Erstellung von verbindenden Apps (z.B. ein App-eigener Kalender), der sich mit dem Smartphone-eigenen Kalender aktualisiert
+- Tastatur-UX: Die virtuelle Tastatur muss berücksichtigt werden. Das Schreibgefühl soll ähnlich dem von WhatsApp/Telegramm gestaltet werden ("Liebe")
+
+### Technische Aspekte & Performance
+
+- Speicherverwaltung: Untersuchung der Speichernutzung der aktuellen Apps
+- Effizienz: Eine effizientere Speicherverwaltung des Chats insgesamt ist erforderlich
+- Code-Management (Branches): Die Branches müssen erweitert werden, um zu verhindern, dass 40 verschiedene Commits ohne aussagekräftige Nachricht entstehen
+
+### KI-Funktionalität & Offene Fragen
+
+- KI-Bildgenerierung: Es wurde die Funktion /KiImage? diskutiert (möglicherweise ein Command zur Bildgenerierung)
+- Action Item (Andrijan & Nico): Einrichten eines KI-Listeners
+
+### Zukünftige Features & Ausblick
+
+- Customization: Implementierung von customizable Commands (z.B. für Apps)
+- Chat-Funktionalität: Hinzufügen von Pin-Messages
+- Herausforderung: Klärung, wie ständig laufende Apps dem Nutzer angezeigt werden sollen
+</details>
+
+---
+
+<details>
+<summary>14.11.2025</summary>
+
+### Aktuelle Fortschritte & Technische Fragen
+
+- Tetris-Prototyp: Die nativen Anfänge der Tetris-App wurden präsentiert
+- Chat-Architektur (Firestore/Firebase):
+   - Frage nach der Implementierung von mehreren Chats pro Account.
+   - Clientseitiges Synchronisieren der Chats ist ein weiterer Punkt.
+- Distribution & Optimierung (Reales Handy):
+   - Die App muss für das reale Handy optimiert werden.
+   - Distributionsfragen müssen geklärt werden: Apple "TestFlight", Google Play Store/Android.
+   - Siamak soll bei Fragen zur Distribution kontaktiert werden.
+   - Die Strategie für das Update der App muss definiert werden.
+
+### Organisation & Team-Transparenz
+
+- Setup/Organisation: Soll umstrukturiert und transparenter gemacht werden.
+- Team-Struktur: Klärung, wie das Team zusammengestellt ist.
+- Kontribution: Bereitstellung von Informationen, wie man kontributieren kann.
+
+### Zukünftige Features & Fokussierung
+
+- Features einfrieren: Es sollen keine NEUEN Apps mehr hinzugefügt werden. Der Fokus liegt nun auf der Qualitätssteigerung und Usability.
+- Geplante allgemeine Features:
+
+    - Allgemeine Settings implementieren.
+    - Möglichkeit für mehrere Chaträume.
+- Spezifische KI/Chat-Features:
+
+    -  Eventplaner: Soll einen eigenen Chat bekommen.
+    - Überlegung, die AI als eigene Entität im Chat darzustellen.
 </details>
 
 ---
