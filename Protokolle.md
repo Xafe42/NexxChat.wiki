@@ -6,6 +6,7 @@ title: Protokolle
 
 
 
+
 # :memo: Protokolle (chronologisch)
 
 ---
@@ -116,31 +117,31 @@ title: Protokolle
 
 - Tetris-Prototyp: Die nativen Anfänge der Tetris-App wurden präsentiert
 - Chat-Architektur (Firestore/Firebase):
-   - Frage nach der Implementierung von mehreren Chats pro Account.
-   - Clientseitiges Synchronisieren der Chats ist ein weiterer Punkt.
+   - Frage nach der Implementierung von mehreren Chats pro Account
+   - Clientseitiges Synchronisieren der Chats ist ein weiterer Punkt
 - Distribution & Optimierung (Reales Handy):
-   - Die App muss für das reale Handy optimiert werden.
-   - Distributionsfragen müssen geklärt werden: Apple "TestFlight", Google Play Store/Android.
-   - Siamak soll bei Fragen zur Distribution kontaktiert werden.
-   - Die Strategie für das Update der App muss definiert werden.
+   - Die App muss für das reale Handy optimiert werden
+   - Distributionsfragen müssen geklärt werden: Apple "TestFlight", Google Play Store/Android
+   - Siamak soll bei Fragen zur Distribution kontaktiert werden
+   - Die Strategie für das Update der App muss definiert werden
 
 ### Organisation & Team-Transparenz
 
-- Setup/Organisation: Soll umstrukturiert und transparenter gemacht werden.
-- Team-Struktur: Klärung, wie das Team zusammengestellt ist.
-- Kontribution: Bereitstellung von Informationen, wie man kontributieren kann.
+- Setup/Organisation: Soll umstrukturiert und transparenter gemacht werden
+- Team-Struktur: Klärung, wie das Team zusammengestellt ist
+- Kontribution: Bereitstellung von Informationen, wie man kontributieren kann
 
 ### Zukünftige Features & Fokussierung
 
-- Features einfrieren: Es sollen keine NEUEN Apps mehr hinzugefügt werden. Der Fokus liegt nun auf der Qualitätssteigerung und Usability.
+- Features einfrieren: Es sollen keine NEUEN Apps mehr hinzugefügt werden. Der Fokus liegt nun auf der Qualitätssteigerung und Usability
 - Geplante allgemeine Features:
 
-    - Allgemeine Settings implementieren.
-    - Möglichkeit für mehrere Chaträume.
+    - Allgemeine Settings implementieren
+    - Möglichkeit für mehrere Chaträume
 - Spezifische KI/Chat-Features:
 
-    -  Eventplaner: Soll einen eigenen Chat bekommen.
-    - Überlegung, die AI als eigene Entität im Chat darzustellen.
+    -  Eventplaner: Soll einen eigenen Chat bekommen
+    - Überlegung, die AI als eigene Entität im Chat darzustellen
 </details>
 
 ---
