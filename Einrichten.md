@@ -1,4 +1,4 @@
-# NexxChat Setup Guide
+# 👨‍💻 NexxChat Setup Guide
 
 ---
 
