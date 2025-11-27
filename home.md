@@ -7,5 +7,7 @@ Mobile-First Kommunikations- und Social-Plattform. Entwicklung einer plattformü
 
 1. [Das Team](Team-Struktur-Rollenverteilung)
 2. [Tech Stack](Tech-Stack)
-3. [Protokolle](Protokolle)
+3. [Einrichten](Einrichten)
+4. [Protokolle](Protokolle)
+5. [Playtest](Playtest)
 
