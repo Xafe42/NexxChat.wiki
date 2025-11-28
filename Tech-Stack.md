@@ -10,7 +10,7 @@
 | **KI: Bildgenerierung**         | **Pollination AI**                                                                  | Für Avatare, Sticker, Bildgenerierung innerhalb der App.                        |
 | **KI: Support Bot / Assistant** | **Google Gemini API**                                                               | Intelligente Antworten, Chatbot, Moderation, Wissenssuche.                      |
 | **Versionsverwaltung**          | **GitLab** (Hochschule)                                                             | Code-Verwaltung, CI/CD Pipelines, Boards.                                       |
-| **Entwicklungsumgebung**        | **Android Studio** oder **Visual Studio Code**                                      | Primäre Entwicklungsumgebungen für Flutter.                                     |
+| **Entwicklungsumgebung**        | **Visual Studio Code**                                      | Primäre Entwicklungsumgebungen für Flutter.                                     |
 | **Emulation / Debugging**       | **Android Studio Emulator**                                                         | Zum Testen, Profilen und Debuggen.                                              |
 
 ---
