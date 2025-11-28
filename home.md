@@ -1,7 +1,7 @@
 # :books: Projekt Wiki NexxChat
 
 ## Projektbeschreibung
-Mobile-First Kommunikations- und Social-Plattform. Entwicklung einer plattformübergreifenden Chat-Anwendung (Mobile/Android priorisiert) mit den Kernfunktionen Echtzeit-Text/Multimedia-Chat, KI-Unterstützung sowie umfangreichen Erweiterungen (Event-Planer, Forum, MensaApp usw).
+Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung einer plattformübergreifenden Chat-Anwendung (Mobile/Android priorisiert) mit Echtzeit-Text- und Multimedia-Chat, Dark/Light Mode, KI-Unterstützung und interaktiven Mini-Apps wie Event-Planer, Tetris, KI-Bildgenerator und Chat-Commands.
 
 ## Inhaltsverzeichnis
 
