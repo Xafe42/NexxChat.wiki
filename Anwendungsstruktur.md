@@ -1,6 +1,6 @@
 🏦 Anwendungsstruktur (Stand 28.11.2025)
 
-lib/
+ lib/
  ├─ apps/
  │   ├─ flutter-tetris/
  │   │    ├─ gamer/
@@ -64,4 +64,4 @@ lib/
  │   ├─ main.dart
  │   └─ theme_notifier.dart
  │
- └─ main.dart
+ └─ main.dart`
