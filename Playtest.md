@@ -46,13 +46,20 @@ Erwartet: Sauberes, konsistentes Design und verständliche Bedienung.
 _Quantitativ:_
 
 Wie intuitiv war die Bedienung? (1–5)
+
 Wie schnell fühlte sich die App an? (1–5)
+
 Wie stabil funktionierten die Funktionen? (1–5)
+
 Wie zufrieden bist du insgesamt? (1–5)
 
 _Qualitativ:_
 
 Welche Funktion hat am besten funktioniert? (Freitext)
+
 Welche Funktion war verwirrend oder hat Probleme gemacht? (Freitext)
+
 Was würdest du verbessern? (Freitext)
+
 Wie wahrscheinlich würdest du die App weiterempfehlen? (1–10)
+
