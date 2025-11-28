@@ -1,7 +1,7 @@
 🏦 Anwendungsstruktur (Stand 28.11.2025)
 
  lib/
- ├─ apps/
+ apps/
  │   ├─ flutter-tetris/
  │   │    ├─ gamer/
  │   │    ├─ generated/
