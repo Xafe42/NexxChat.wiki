@@ -1,33 +1,56 @@
 # 🤳 5-Minuten-Playtest – Aufgabenliste
 
 
-## Intro
+## Testplan A - Onboarding & Accounts (5 Minuten)
 
-„Bitte mache die folgenden Schritte und sag laut, was du denkst.“
+### Zweck: Überprüfung von Registrierung, Login, Logout & Fehlermeldungen. Aufgaben:
 
-### Aufgabe 1: Kernfunktion
+- App starten 
+- Registrieren mit neuer gültiger E-Mail + Passwort
+- Registrierung mit bereits existierender E-Mail testen → Fehlermeldung
+- Logout über Settings
+- Login erneut testen Erwartetes Ergebnis: Registrierung, Fehleranzeige, Login/Logout funktionieren
 
-1. Registriere dich.
+## Testplan B - Private Chat & Messaging (5 Minuten)
 
-2. Sende eine Nachricht im Chat.
+### Zweck: Test von Chat, Nachrichten, Medien & Reactions. Aufgaben:
 
-### Aufgabe 2: Highlight-Feature
+- Neuen Benutzer über "+" auswählen → Private Screen öffnet sich 
+- Textnachricht senden
+- Bild über Galerie & Kamera senden
+- Reaction hinzufügen, ändern & entfernen
+- Typing Indikator testen
+- Scroll-To-Bottom Button testen Erwartetes Ergebnis: Nachrichten/Bilder/Reaction/Typing funktionieren
 
-Nutze eines der folgenden Features:
+## Testplan C - Gruppen & Mini-Apps (5 Minuten)
 
-- KI-Bildgenerator
-- KI-Support-Bot.
+### Zweck: Gruppenfunktion & Mini-Apps testen. Aufgaben:
 
-### Aufgabe 3: Zusatzfeature
+- Gruppe erstellen, Mitglieder hinzufügen → erscheint bei allen 
+- /hello Hello Mini-App senden
+- Tetris spielen → Score senden
+- /event Event planen & Reaction testen
+- KI-Bild generieren & senden → Reaction testen Erwartetes Ergebnis: Gruppen, Mini-Apps, Event & KI funktionieren
 
-Starte Tetris oder Erstelle ein Event.
+## Testplan D- Design, Personalisierung & UX (5 Minuten)
 
-### Abschluss
+### Zweck: Design, Dark/Light Mode & UX testen. Aufgaben:
 
-- Stelle folgende 3 Fragen:
+- Dark/Light Mode testen 
+- Chat-Personalisierung testen (Bubble-Farben etc.)
+- Verständlichkeit der UI testen
+- Score/Layouts prüfen Erwartetes Ergebnis: Sauberes UI, Themes & Personalisierung funktionieren
 
-   - Was war am einfachsten?
+## Umfrage (5 Minuten)
 
-   - Was war verwirrend?
+### Zweck: Qualitatives & quantitatives Feedback zum Test. Beispielfragen:
 
-   - Was würdest du verbessern oder entfernen?
+- Wie intuitiv war die Bedienung? (1-5) 
+- 
+- Wie bewertest du die Geschwindigkeit der App? (1-5)
+- 
+- Welche Funktion hat am besten funktioniert? (Freitext)
+- 
+- Welche Funktion war verwirrend oder problematisch? (Freitext)
+- 
+- Wie wahrscheinlich würdest du die App weiterempfehlen? (1-10)
