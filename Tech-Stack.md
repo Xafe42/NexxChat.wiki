@@ -1,16 +1,17 @@
-## ⚙️Tech-Stack (Definiert) 🛠️
-
-Der folgende Technologie-Stack wurde für NexxChat gewählt, um die Realtime- und Mobile-First-Anforderungen optimal zu erfüllen.
-
-| Komponente | Technologie | Anmerkung |
-| :--- | :--- | :--- |
-| **Frontend (Mobile/Web)** | **React Native** oder **Flutter**| Cross-Plattform-Entwicklung mit JavaScript/TypeScript. |
-| **Backend (Logik)** | **Node.js & Express** | Für die Implementierung spezifischer REST-APIs (z.B. für die MensaApp oder KI-Schnittstellen). |
-| **Datenbank & Realtime** | **Firebase** (Firestore / Realtime DB) | Backend-as-a-Service (BaaS) für Realtime-Synchronisation, Authentifizierung und Hosting. |
-| **Realtime-Layer** | **Firebase Realtime-Synchronisation** | Wird direkt über das Firebase SDK gelöst und ersetzt traditionelle WebSockets im Kern-Chat. |
-| **Versionsverwaltung** | **GitLab** (der Hochschule) | Zentrales Tool für Code-Verwaltung, Issues und Boards. |
-| **Entwicklungsumgebung** | **Visual Studio Code** (VS Code) | Der primäre Code-Editor für Frontend (React Native) und Backend (Node.js). |
-| **Emulation / Debugging** | **Android Studio** | Notwendig für den Android-Emulator und tiefgreifendes Debugging der React Native App. |
+| Komponente                      | Technologie                                                                         | Anmerkung                                                                       |
+| :------------------------------ | :---------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ |
+| **Frontend (Mobile/Web)**       | **Flutter**                                                                         | Single-Codebase für Android, iOS und Web; hohe Performance und konsistentes UI. |
+| **Programmiersprache**          | **Dart**                                                                            | Moderne, performante Sprache, optimal für Flutter.                              |
+| **Backend (Logik)**             | **Kein dediziertes Backend** – Logik erfolgt **clientseitig** in Flutter + Firebase | Keine Serververwaltung; niedriger Wartungsaufwand.                              |
+| **Datenbank & Realtime**        | **Firebase Firestore**                                                              | Dokumentenbasierte NoSQL-Datenbank mit nativer Realtime-Synchronisation.        |
+| **Realtime-Layer**              | **Firebase SDK Listener** (Firestore / Realtime DB)                                 | Direkt im Client implementiert; ersetzt WebSockets vollständig.                 |
+| **Authentifizierung**           | **Firebase Authentication**                                                         | E-Mail/Passwort, Google, Apple, anonyme Sessions u. a.                          |
+| **Medien-Speicher**             | **Firebase Storage**                                                                | Speicherung von Bildern, generierten Dateien, Uploads usw.                      |
+| **KI: Bildgenerierung**         | **Pollination AI**                                                                  | Für Avatare, Sticker, Bildgenerierung innerhalb der App.                        |
+| **KI: Support Bot / Assistant** | **Google Gemini API**                                                               | Intelligente Antworten, Chatbot, Moderation, Wissenssuche.                      |
+| **Versionsverwaltung**          | **GitLab** (Hochschule)                                                             | Code-Verwaltung, CI/CD Pipelines, Boards.                                       |
+| **Entwicklungsumgebung**        | **Android Studio** oder **Visual Studio Code**                                      | Primäre Entwicklungsumgebungen für Flutter.                                     |
+| **Emulation / Debugging**       | **Android Studio Emulator**                                                         | Zum Testen, Profilen und Debuggen.                                              |
 
 ---
 
