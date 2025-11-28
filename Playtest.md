@@ -46,11 +46,7 @@
 ### Zweck: Qualitatives & quantitatives Feedback zum Test. Beispielfragen:
 
 - Wie intuitiv war die Bedienung? (1-5) 
-- 
 - Wie bewertest du die Geschwindigkeit der App? (1-5)
-- 
 - Welche Funktion hat am besten funktioniert? (Freitext)
-- 
 - Welche Funktion war verwirrend oder problematisch? (Freitext)
-- 
 - Wie wahrscheinlich würdest du die App weiterempfehlen? (1-10)
