@@ -1,52 +1,84 @@
 # 🤳 5-Minuten-Playtest – Aufgabenliste
 
+1. Onboarding (ca. 1 Minute)
 
-## Testplan A - Onboarding & Accounts (5 Minuten)
+App starten
 
-### Zweck: Überprüfung von Registrierung, Login, Logout & Fehlermeldungen. Aufgaben:
+Mit einer neuen E-Mail registrieren
 
-- App starten 
-- Registrieren mit neuer gültiger E-Mail + Passwort
-- Registrierung mit bereits existierender E-Mail testen → Fehlermeldung
-- Logout über Settings
-- Login erneut testen Erwartetes Ergebnis: Registrierung, Fehleranzeige, Login/Logout funktionieren
+Direkt danach erneut mit bereits existierender E-Mail versuchen → Fehlermeldung prüfen
 
-## Testplan B - Private Chat & Messaging (5 Minuten)
+Logout über Einstellungen
 
-### Zweck: Test von Chat, Nachrichten, Medien & Reactions. Aufgaben:
+Wieder einloggen
 
-- Neuen Benutzer über "+" auswählen → Private Screen öffnet sich 
-- Textnachricht senden
-- Bild über Galerie & Kamera senden
-- Reaction hinzufügen, ändern & entfernen
-- Typing Indikator testen
-- Scroll-To-Bottom Button testen Erwartetes Ergebnis: Nachrichten/Bilder/Reaction/Typing funktionieren
+Erwartet: Registrierung ok, Fehlermeldung korrekt, Logout/Login funktioniert.
 
-## Testplan C - Gruppen & Mini-Apps (5 Minuten)
+2. Private Chat & Messaging (ca. 1–1,5 Minuten)
 
-### Zweck: Gruppenfunktion & Mini-Apps testen. Aufgaben:
+Über "+" einen Benutzer auswählen → Privater Chat öffnet sich
 
-- Gruppe erstellen, Mitglieder hinzufügen → erscheint bei allen 
-- /hello Hello Mini-App senden
-- Tetris spielen → Score senden
-- /event Event planen & Reaction testen
-- KI-Bild generieren & senden → Reaction testen Erwartetes Ergebnis: Gruppen, Mini-Apps, Event & KI funktionieren
+Textnachricht senden
 
-## Testplan D- Design, Personalisierung & UX (5 Minuten)
+Bild aus Galerie oder Kamera senden
 
-### Zweck: Design, Dark/Light Mode & UX testen. Aufgaben:
+Reaction zu einer Nachricht hinzufügen, ändern & entfernen
 
-- Dark/Light Mode testen 
-- Chat-Personalisierung testen (Bubble-Farben etc.)
-- Verständlichkeit der UI testen
-- Score/Layouts prüfen Erwartetes Ergebnis: Sauberes UI, Themes & Personalisierung funktionieren
+Typing-Indikator beobachten
 
-## Umfrage (5 Minuten)
+Scroll-to-Bottom Button testen
 
-### Zweck: Qualitatives & quantitatives Feedback zum Test. Beispielfragen:
+Erwartet: Alle Chatfunktionen inkl. Bilder & Reactions funktionieren flüssig.
 
-- Wie intuitiv war die Bedienung? (1-5) 
-- Wie bewertest du die Geschwindigkeit der App? (1-5)
-- Welche Funktion hat am besten funktioniert? (Freitext)
-- Welche Funktion war verwirrend oder problematisch? (Freitext)
-- Wie wahrscheinlich würdest du die App weiterempfehlen? (1-10)
+3. Gruppen & Mini-Apps (ca. 1,5 Minuten)
+
+Neue Gruppe erstellen und 1–2 Mitglieder hinzufügen
+
+Gruppe erscheint bei allen Teilnehmern
+
+Mini-App /hello senden
+
+Tetris öffnen → kurz spielen → Score senden
+
+/event Event planen und Reactions darauf testen
+
+KI-Bild generieren (z. B. „Katze im Weltraum“) und in die Gruppe senden
+
+Reaction auf das Bild testen
+
+Erwartet: Gruppen, Events, Mini-Apps & KI-Bild sind sichtbar und reagieren korrekt.
+
+4. Design, Personalisierung & UX (ca. 30–45 Sekunden)
+
+Dark/Light Mode umschalten
+
+Chat-Personalisierung ausprobieren (z. B. Bubble-Farben)
+
+Kurz prüfen:
+
+Ist die UI verständlich?
+
+Stimmen Layouts / Abstände?
+
+Erwartet: Sauberes, konsistentes Design und verständliche Bedienung.
+
+📝 Umfrage (nach dem Test – 2–3 Minuten)
+Quantitativ
+
+Wie intuitiv war die Bedienung? (1–5)
+
+Wie schnell fühlte sich die App an? (1–5)
+
+Wie stabil funktionierten die Funktionen? (1–5)
+
+Wie zufrieden bist du insgesamt? (1–10)
+
+Qualitativ
+
+Welche Funktion hat am besten funktioniert? (Freitext)
+
+Welche Funktion war verwirrend oder hat Probleme gemacht? (Freitext)
+
+Was würdest du verbessern? (Freitext)
+
+Wie wahrscheinlich würdest du die App weiterempfehlen? (1–10)
