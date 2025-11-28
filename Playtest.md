@@ -41,7 +41,7 @@ Erwartet: Gruppen, Events, Mini-Apps & KI-Bild sind sichtbar und reagieren korre
 Erwartet: Sauberes, konsistentes Design und verständliche Bedienung.
 
 
-📝 **Umfrage **
+**Umfrage**
 
 _Quantitativ:_
 
