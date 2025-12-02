@@ -58,3 +58,4 @@ _Qualitativ:_
 - Was würdest du verbessern? (Freitext)
 - Wie wahrscheinlich würdest du die App weiterempfehlen? (1–10)
 
+Erwartet: Tester scannen mit ihrem Smartphone einen von uns zur Verfügung gestellten QR-Code und werden dann auf unsere Umfrage weitergeleitet, welche von Ihnen ausgefüllt und im Anschluss des Playtests von uns ausgewertet wird.
