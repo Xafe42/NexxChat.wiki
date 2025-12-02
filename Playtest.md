@@ -28,6 +28,7 @@ Erwartet: Alle Chatfunktionen inkl. Bilder & Reactions funktionieren flüssig.
 - Mini-App /hello senden
 - Tetris öffnen → kurz spielen → Score senden
 -/event Event planen und Reactions darauf testen
+- Support Bot eine Nachricht schicken
 - KI-Bild generieren (z. B. „Katze im Weltraum“) und in die Gruppe senden
 - Reaction auf das Bild testen
 
@@ -57,8 +58,3 @@ _Qualitativ:_
 - Was würdest du verbessern? (Freitext)
 - Wie wahrscheinlich würdest du die App weiterempfehlen? (1–10)
 
-**Ziele des Tests:**
-Beschreibt klar, welche Aspekte eures Projekts überprüft werden sollen und welche Fragen ihr durch den Playtest beantworten möchtet.
-
-**Protokollierung:**
-Definiert, wie Testergebnisse dokumentiert werden (für die spätere Auswertung).
