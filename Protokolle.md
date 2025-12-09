@@ -7,6 +7,7 @@ title: Protokolle
 
 
 
+
 # :memo: Protokolle (chronologisch)
 
 ---
@@ -198,4 +199,53 @@ title: Protokolle
 - Wiki-Dokumentation vervollständigen
 - Grundfunktionen stabilisieren vor Playtest
 - Testplan und Survey bis Freitag erstellen
+</details>
+
+---
+
+<details>
+<summary>05.12.2025</summary>
+
+### Playtest-Vorbereitung und Durchführung
+- Testgeräte: Die Playtester werden voraussichtlich unsere eigenen Android-Geräte für den Test nutzen.
+
+- Test-Aktivität: Die primäre Aktivität wird das Chatten sein, entweder mit anderen Playtestern oder im Notfall mit Teammitgliedern.
+
+### Feedback-Erfassung:
+
+- Die Weiterempfehlungswahrscheinlichkeit soll über einen NPS-Score (Net Promoter Score) ermittelt werden.
+
+- Google Forms soll für weitere nützliche Fragen eingesetzt werden.
+
+- Wichtig: Die Fragen in den Formularen müssen klar und nützlich formuliert werden.
+
+### Dokumentation vor Ort:
+
+- Laptops müssen zum Playtest mitgenommen werden.
+
+- Es müssen Notizen darüber gemacht werden, was gut und was schief läuft.
+
+- Die gesammelten Daten müssen ausgewertet werden.
+
+### Präsentierte und Neue Features
+
+Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
+
+- Videochat
+
+- Datenschutzerklärung
+
+- Allgemeine Einstellungen
+
+- KI-Image-Erstellung
+
+- Private Chats
+
+- Technologie: Einsatz von Zego-Cloud für den Videochat.
+
+### Rechtliche Aspekte (Datenschutz)
+
+- Anforderung: Klärung, was realistisch für den Datenschutz getan werden muss, um die App später zu veröffentlichen.
+
+- Status: Es wurde festgestellt, dass es keine Hürden nach dem sogenannten "Greenlighting" (der Genehmigung) durch den App Store/Play Store gibt.
 </details>
