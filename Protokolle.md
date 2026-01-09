@@ -252,6 +252,26 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 
 ---
 
+<details>
+<summary>22.12.2025</summary>
+**Auswertung Playtest**
+
+* In Announcements Auswertung angucken
+* Screenshots hinterlegen - Dokument erstellen oder in Wiki + Mit Google Sheets Tabelle verbinden
+* Next Steps aufschreiben
+* Retry Einbinden bei Support Bot etc. danach Fehlermeldung
+* Usability verbessern (Upload Bilder/Spinner)
+* Crashlytics angucken in Firebase
+* Grundgerüst verbessern
+* Chatraum bei Endpräsentation erstellen für Feedback (Exceptions in Crashlytics)
+* Benachrichtigung implementieren
+* Refactoring/ Code verschönern aufräumen
+* Scroll to Button (nicht nach ganz unten/ Archivierte Chats)
+* Wie hat sich die App Entwickelt/ Welche Probleme gab es
+
+</details>
+
+---
 
 <details>
 <summary>09.01.2026</summary>
@@ -283,24 +303,5 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 - Migration des Projekts von **GitLab nach GitHub** (z. B. für Bewerbungszwecke)
 - Veröffentlichung als **Open-Source-Projekt** zur Weiterentwicklung durch Dritte
 - Alternativ: **Beendigung des Projekts**
-
-</details>
-
-<details>
-<summary>22.12.2025</summary>
-**Auswertung Playtest**
-
-* In Announcements Auswertung angucken
-* Screenshots hinterlegen - Dokument erstellen oder in Wiki + Mit Google Sheets Tabelle verbinden
-* Next Steps aufschreiben
-* Retry Einbinden bei Support Bot etc. danach Fehlermeldung
-* Usability verbessern (Upload Bilder/Spinner)
-* Crashlytics angucken in Firebase
-* Grundgerüst verbessern
-* Chatraum bei Endpräsentation erstellen für Feedback (Exceptions in Crashlytics)
-* Benachrichtigung implementieren
-* Refactoring/ Code verschönern aufräumen
-* Scroll to Button (nicht nach ganz unten/ Archivierte Chats)
-* Wie hat sich die App Entwickelt/ Welche Probleme gab es
 
 </details>
