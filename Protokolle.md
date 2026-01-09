@@ -255,29 +255,25 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 
 <details>
 <summary>09.01.2026</summary>
-Next Steps
+## Next Steps
 
-Ergänzung von Piktogrammen zur besseren visuellen Strukturierung der Benutzeroberfläche
+- Ergänzung von **Piktogrammen** zur besseren visuellen Strukturierung der Benutzeroberfläche
+- Implementierung eines **„Hidden Chats“-Buttons**
+- Vereinheitlichung und **konsistentes Design** aller UI-Elemente
+- **Refactoring** des bestehenden Codes
+- Durchführung von **Qualitätssicherungsmaßnahmen** (Tests, Reviews)
 
-Implementierung eines „Hidden Chats“-Buttons
+## Dokumentation
 
-Vereinheitlichung und konsistentes Design aller UI-Elemente
+- Erstellung einer Anleitung:  
+  **Wie können Entwickler:innen eine neue Mini-App hinzufügen?**  
+  (Architektur, notwendige Schritte, Konventionen)
 
-Refactoring des bestehenden Codes
+## Zukunft der App nach dem 13.02.2026
 
-Durchführung von Qualitätssicherungsmaßnahmen (Tests, Review)
+- Übertragung des **GitLab-Repositories nach GitHub**  
+  (z. B. für spätere Bewerbungen und bessere Sichtbarkeit)
+- Veröffentlichung als **Open-Source-Projekt**, sodass externe Entwickler:innen die App weiterentwickeln können
+- Alternativ: „App sterben lassen“ 
 
-Dokumentation
-
-Erstellung einer Anleitung: Wie können Entwickler:innen eine neue Mini-App hinzufügen?
-(Architektur, notwendige Schritte, Konventionen)
-
-Zukunft der App nach dem 13.02.2026
-
-Übertragung des GitLab-Repositories nach GitHub
-(z. B. für spätere Bewerbungen und bessere Sichtbarkeit)
-
-Veröffentlichung als Open-Source-Projekt, sodass externe Entwickler:innen die App weiterentwickeln können
-
-Alternativ: Einstellung des Projekts („App sterben lassen“)
 </details>
