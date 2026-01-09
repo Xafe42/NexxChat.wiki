@@ -254,6 +254,7 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 
 <details>
 <summary>22.12.2025</summary>
+
 ## Auswertung Playtest
 
 * In Announcements Auswertung angucken
