@@ -256,25 +256,46 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 <details>
 <summary>09.01.2026</summary>
 
+## Protokoll – 09.01.2026
+
+### Themen & Ergebnisse
+
+- **Playtest-Auswertung**
+  - Ergebnisse des Playtests wurden besprochen
+  - Neue Features wurden vorgestellt
+
+- **Dokumentation (GitLab Wiki)**
+  - Bestehende Dokumentation soll überarbeitet werden
+  - Playtest-Auswertung wird ins Wiki integriert
+  - Erklärung bereits vorhandener Funktionen:
+    - Funktionsweise der App
+    - Wie neue Inhalte bzw. Mini-Apps erstellt werden
+  - Wichtige **architektonische Entscheidungen** und **Design-Entscheidungen** sollen dokumentiert werden
+
+---
+
 ## Next Steps
 
-- Ergänzung von **Piktogrammen** zur besseren visuellen Strukturierung der Benutzeroberfläche
+### Weiterentwicklung der App
+
+- Ergänzung von **Piktogrammen** für eine einfachere und klarere UI-Struktur
 - Implementierung eines **„Hidden Chats“-Buttons**
 - Vereinheitlichung und **konsistentes Design** aller UI-Elemente
 - **Refactoring** des bestehenden Codes
 - Durchführung von **Qualitätssicherungsmaßnahmen** (Tests, Reviews)
 
-## Dokumentation
+### Dokumentation
 
-- Erstellung einer Anleitung:  
-  **Wie können Entwickler:innen eine neue Mini-App hinzufügen?**  
-  (Architektur, notwendige Schritte, Konventionen)
+- Erstellung bzw. Erweiterung einer Anleitung:  
+  **Wie können Entwickler:innen eine neue Mini-App hinzufügen?**
+
+---
 
 ## Zukunft der App nach dem 13.02.2026
 
-- Übertragung des **GitLab-Repositories nach GitHub**  
-  (z. B. für spätere Bewerbungen und bessere Sichtbarkeit)
-- Veröffentlichung als **Open-Source-Projekt**, sodass externe Entwickler:innen die App weiterentwickeln können
-- Alternativ: „App sterben lassen“ 
+- Migration des **GitLab-Repositories nach GitHub**  
+  (z. B. für spätere Bewerbungen)
+- Veröffentlichung als **Open-Source-Projekt**, sodass andere die App weiterentwickeln können
+- Alternativ: **Einstellung des Projekts** („App sterben lassen“)
 
 </details>
