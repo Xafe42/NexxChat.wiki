@@ -255,6 +255,7 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 
 <details>
 <summary>09.01.2026</summary>
+
 ## Next Steps
 
 - Ergänzung von **Piktogrammen** zur besseren visuellen Strukturierung der Benutzeroberfläche
