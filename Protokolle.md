@@ -258,44 +258,32 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 
 ## Protokoll – 09.01.2026
 
-### Themen & Ergebnisse
+### Zusammenfassung
 
-- **Playtest-Auswertung**
-  - Ergebnisse des Playtests wurden besprochen
-  - Neue Features wurden vorgestellt
-
-- **Dokumentation (GitLab Wiki)**
-  - Bestehende Dokumentation soll überarbeitet werden
-  - Playtest-Auswertung wird ins Wiki integriert
-  - Erklärung bereits vorhandener Funktionen:
-    - Funktionsweise der App
-    - Wie neue Inhalte bzw. Mini-Apps erstellt werden
-  - Wichtige **architektonische Entscheidungen** und **Design-Entscheidungen** sollen dokumentiert werden
+- Die Ergebnisse des **Playtests** wurden ausgewertet und neue geplante Features vorgestellt.
+- Die **GitLab-Wiki-Dokumentation** soll grundlegend überarbeitet und erweitert werden.
+  - Integration der Playtest-Auswertung
+  - Erklärung bereits vorhandener Funktionen und deren Nutzung
+  - Beschreibung, wie neue **Mini-Apps** erstellt und eingebunden werden
+  - Dokumentation wichtiger **architektonischer** und **Design-Entscheidungen**
 
 ---
 
 ## Next Steps
 
-### Weiterentwicklung der App
-
-- Ergänzung von **Piktogrammen** für eine einfachere und klarere UI-Struktur
-- Implementierung eines **„Hidden Chats“-Buttons**
-- Vereinheitlichung und **konsistentes Design** aller UI-Elemente
-- **Refactoring** des bestehenden Codes
-- Durchführung von **Qualitätssicherungsmaßnahmen** (Tests, Reviews)
-
-### Dokumentation
-
-- Erstellung bzw. Erweiterung einer Anleitung:  
-  **Wie können Entwickler:innen eine neue Mini-App hinzufügen?**
+- Verbesserung der Benutzeroberfläche durch:
+  - Ergänzung von **Piktogrammen**
+  - Einführung eines **„Hidden Chats“-Buttons**
+  - Vereinheitlichung des **UI-Designs**
+- **Refactoring** des Codes und Durchführung von **Qualitätssicherung**
+- Erweiterung und Pflege der **technischen Dokumentation**
 
 ---
 
 ## Zukunft der App nach dem 13.02.2026
 
-- Migration des **GitLab-Repositories nach GitHub**  
-  (z. B. für spätere Bewerbungen)
-- Veröffentlichung als **Open-Source-Projekt**, sodass andere die App weiterentwickeln können
-- Alternativ: **Einstellung des Projekts** („App sterben lassen“)
+- Migration des Projekts von **GitLab nach GitHub** (z. B. für Bewerbungszwecke)
+- Veröffentlichung als **Open-Source-Projekt** zur Weiterentwicklung durch Dritte
+- Alternativ: **Beendigung des Projekts**
 
 </details>
