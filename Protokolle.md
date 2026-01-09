@@ -256,7 +256,7 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 <details>
 <summary>09.01.2026</summary>
 
-### Zusammenfassung
+## Zusammenfassung
 
 - Die Ergebnisse des **Playtests** wurden ausgewertet und neue geplante Features vorgestellt.
 - Die **GitLab-Wiki-Dokumentation** soll grundlegend überarbeitet und erweitert werden.
