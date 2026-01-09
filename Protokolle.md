@@ -254,7 +254,7 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 
 <details>
 <summary>22.12.2025</summary>
-**Auswertung Playtest**
+### Auswertung Playtest
 
 * In Announcements Auswertung angucken
 * Screenshots hinterlegen - Dokument erstellen oder in Wiki + Mit Google Sheets Tabelle verbinden
