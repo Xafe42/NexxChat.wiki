@@ -256,8 +256,6 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 <details>
 <summary>09.01.2026</summary>
 
-## Protokoll – 09.01.2026
-
 ### Zusammenfassung
 
 - Die Ergebnisse des **Playtests** wurden ausgewertet und neue geplante Features vorgestellt.
