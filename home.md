@@ -11,4 +11,5 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 4. [Einrichten](Einrichten)
 5. [Protokolle](Protokolle)
 6. [Playtest](Playtest)
+7. [Playtest Auswertung](Playtest-Auswertung)
 
