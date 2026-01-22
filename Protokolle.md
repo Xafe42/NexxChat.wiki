@@ -306,3 +306,43 @@ Im Rahmen des Treffens wurden folgende Features vorgestellt oder diskutiert:
 - Alternativ: **Beendigung des Projekts**
 
 </details>
+
+---
+
+<details>
+<summary>16.01.2026</summary>
+
+## Projektorganisation & Aktueller Stand
+
+- Status Code-Entwicklung: Aktuelle Ergebnisse wurden präsentiert; Fokus verschiebt sich nun Richtung Dokumentation und Finalisierung
+- Tooling: Einsatz von Granola AI zur effizienten Protokollierung von Meetings
+- Administrative Aufgabe nach Präsentation: Die Notenaufteilung wird teamintern innerhalb von 24 Stunden festgelegt und an Siamak kommuniziert
+
+## Dokumentation & Wiki
+
+- Aufteilung: Die Dokumentation wurde in 5 Kernbereiche unterteilt
+- Inhaltliche Schwerpunkte:
+    - Auflistung aller externen Dienste und Klärung der Lizenzen
+    - Developer Setup: JDK 17 als Voraussetzung festgeschrieben
+    - User Dokumentation: Anleitungen und Funktionserklärungen für Endnutzer
+    - Architektur: Fokus auf das Datenmodell und die Systemstruktur ("Architektur ist wichtig")
+- Wiki-Optimierung: * Erstellung einer klaren Wiki-Struktur inklusive Inhaltsverzeichnis für schnellen Zugriff (Zielgruppe: Siamak)
+    - Integration der Playtest-Auswertung (PDF inkl. Bildmaterial) in das Wiki
+
+## Infrastruktur & Repository-Migration
+
+- Umzug nach GitHub: Da das GitLab-Repository zeitnah gelöscht wird, erfolgt eine Migration zu einer gemeinsamen GitHub-Organisation
+    - Vorteil: Zentraler Zugriff für alle Teilnehmer, Vermeidung von Redundanz
+    - Vorgehen: Repository in das Wiki clonen, Markdown-Dateien für den Export vorbereiten
+    
+- Security: Sicherung und Auslagerung der Secret Keys (nicht im Repository einchecken)
+- Metriken: Auswertung der Gitlab-Commits und Statistiken für die finale Bewertung
+
+## Nächste Schritte (Abschlussphase)
+
+- Wiki-Finalisierung: Struktur aufbauen und Inhalte gemäß der 5 Bereiche einpflegen
+- Migration abschließen: GitHub-Organisation aufsetzen und Code sowie Secrets sicher übertragen
+- Präsentationsvorbereitung: Erstellung der Abschlusspräsentation
+- Deadline: Notenverteilung innerhalb der nächsten 24 Stunden finalisieren
+
+</details>
