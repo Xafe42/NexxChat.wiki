@@ -1,5 +1,7 @@
 # 🔬 Auswertung 
 
+[PlaytestUmfrage.pdf](uploads/f3e0253d7ca4851449c9f5caf7d1912f/PlaytestUmfrage.pdf)
+
 ## Bedienbarkeit & UX - sehr positiv:
 (auf Skala 1-10)
 | Bereich | Mittelwert | Auffälligkeit |
@@ -42,5 +44,7 @@
 - Mini-Apps werden von manchen als **Mehrwert**, von anderen als **Überladung **wahrgenommen
 - Vereinzelte Hinweise auf **Performance-/Flüssigkeitsprobleme**
 - Datengrundlage klein & homogen → **wenig Diversität in der Stichprobe**
+
+
 
 
