@@ -1,6 +1,8 @@
 # 🔬 Auswertung 
 
-[Playtest Umfrage](uploads/f3e0253d7ca4851449c9f5caf7d1912f/PlaytestUmfrage.pdf)
+[Google Forms Ergebnisse](uploads/f3e0253d7ca4851449c9f5caf7d1912f/PlaytestUmfrage.pdf)
+
+[Playtest Auswertung](uploads/0522e529e95462637e6d429daf919a1b/NexxChatAuswertung-Final.pdf)
 
 ## Bedienbarkeit & UX - sehr positiv:
 (auf Skala 1-10)
