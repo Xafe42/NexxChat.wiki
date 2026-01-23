@@ -24,5 +24,6 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Einrichten](Einrichten)
    * [Erste Schritte (WIP)](Erste-Schritte)
    * [Features & Workflows (WIP)](Features-&-Workflows)
+   * [FAQ (WIP)](FAQ)
 
 
