@@ -15,6 +15,5 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 3. **Playtest**
    * [Ablauf](Playtest)
    * [Auswertung](Playtest-Auswertung)
-   * [Bilder](Playtest-Bilder)
 
 
