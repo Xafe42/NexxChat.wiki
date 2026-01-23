@@ -5,13 +5,14 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 
 ## Inhaltsverzeichnis
 
-1. **Das Projekt**
+1. **Projektbeschreibung**
    * [Das Team](Team-Struktur-Rollenverteilung)
-   * [Anwendungsstruktur](Anwendungsstruktur)
    * [Protokolle](Protokolle)
+   * [Links & Zugänge](Links)
 2. **Technisches**
    * [Einrichten](Einrichten)
    * [Tech Stack](Tech-Stack)
+   * [Anwendungsstruktur](Anwendungsstruktur)
 3. **Playtest**
    * [Ablauf](Playtest)
    * [Auswertung](Playtest-Auswertung)
