@@ -14,14 +14,14 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Tech Stack](Tech-Stack)
    * [Anwendungsstruktur](Anwendungsstruktur)
 3. **Prozess**
-   * [Meilensteine](Meilensteine)
+   * [Meilensteine (WIP)](Meilensteine)
    * [Protokolle](Protokolle)
    * [Playtest](Playtest)
    * [Auswertung](Playtest-Auswertung)
 4. **User Dokumentation**
-   * [Systemanforderungen](Systemanforderungen)
-   * [Installation](Installation)
-   * [Erste Schritte](Erste-Schritte)
-   * [Features & Workflows](Features-&-Workflows)
+   * [Systemanforderungen (WIP)](Systemanforderungen)
+   * [Installation (WIP)](Installation)
+   * [Erste Schritte (WIP)](Erste-Schritte)
+   * [Features & Workflows (WIP)](Features-&-Workflows)
 
 
