@@ -9,6 +9,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Das Team](Team-Struktur-Rollenverteilung)
    * [Protokolle](Protokolle)
    * [Links & Zugänge](Links-&-Zugänge)
+   * [Quellen & AI-Disclaimer](Quellen-&-AI-Disclaimer)
 2. **Technisches**
    * [Einrichten](Einrichten)
    * [Tech Stack](Tech-Stack)
