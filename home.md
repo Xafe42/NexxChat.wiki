@@ -7,8 +7,8 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 
 1. **Projektbeschreibung**
    * [Das Team](Team-Struktur-Rollenverteilung)
-   * [Links & Zugänge](Links-&-Zugänge)
-   * [Quellen & AI-Disclaimer](Quellen-&-AI-Disclaimer)
+   * [Links & Zugänge (WIP)](Links-&-Zugänge)
+   * [Quellen & AI-Disclaimer (WIP)](Quellen-&-AI-Disclaimer)
 2. **Architektur & Design**
    * [Tech Stack](Tech-Stack)
    * [Anwendungsstruktur](Anwendungsstruktur)
