@@ -9,10 +9,11 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Das Team](Team-Struktur-Rollenverteilung)
    * [Links & Zugänge](Links-&-Zugänge)
    * [Quellen & AI-Disclaimer](Quellen-&-AI-Disclaimer)
-2. **Technisches**
-   * [Einrichten](Einrichten)
+2. **Architektur & Design**
    * [Tech Stack](Tech-Stack)
    * [Anwendungsstruktur](Anwendungsstruktur)
+   * [Design Entscheidungen (WIP)](Design-Entscheidungen)
+   * [Lizensen (WIP)](Lizensen)
 3. **Prozess**
    * [Meilensteine (WIP)](Meilensteine)
    * [Protokolle](Protokolle)
@@ -20,7 +21,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Auswertung](Playtest-Auswertung)
 4. **User Dokumentation**
    * [Systemanforderungen (WIP)](Systemanforderungen)
-   * [Installation (WIP)](Installation)
+   * [Einrichten](Einrichten)
    * [Erste Schritte (WIP)](Erste-Schritte)
    * [Features & Workflows (WIP)](Features-&-Workflows)
 
