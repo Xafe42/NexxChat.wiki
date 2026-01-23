@@ -7,15 +7,21 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 
 1. **Projektbeschreibung**
    * [Das Team](Team-Struktur-Rollenverteilung)
-   * [Protokolle](Protokolle)
    * [Links & Zugänge](Links-&-Zugänge)
    * [Quellen & AI-Disclaimer](Quellen-&-AI-Disclaimer)
 2. **Technisches**
    * [Einrichten](Einrichten)
    * [Tech Stack](Tech-Stack)
    * [Anwendungsstruktur](Anwendungsstruktur)
-3. **Playtest**
-   * [Ablauf](Playtest)
+3. **Prozess**
+   * [Meilensteine](Meilensteine)
+   * [Protokolle](Protokolle)
+   * [Playtest](Playtest)
    * [Auswertung](Playtest-Auswertung)
+4. **User Dokumentation**
+   * [Systemanforderungen](Systemanforderungen)
+   * [Installation](Installation)
+   * [Erste Schritte](Erste-Schritte)
+   * [Features & Workflows](Features-&-Workflows)
 
 
