@@ -13,7 +13,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Tech Stack](Tech-Stack)
    * [Anwendungsstruktur](Anwendungsstruktur)
    * [Design Entscheidungen (WIP)](Design-Entscheidungen)
-   * [Lizensen (WIP)](Lizensen)
+   * [Lizensen](Lizensen)
 3. **Prozess**
    * [Meilensteine (WIP)](Meilensteine)
    * [Protokolle](Protokolle)
