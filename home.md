@@ -26,7 +26,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Features & Workflows (WIP)](Features-&-Workflows)
    * [FAQ (WIP)](FAQ)
 5. **Entwickler Dokumentation**
-   * [Was wird benötigt (WIP)](Was-wird-benötigt)
+   * [Was wird benötigt](Was-wird-benötigt)
    * [Einrichten](Einrichten)
    * [Projektstruktur (WIP)](Projektstruktur)
    * [Tests ausführen (WIP)](Tests ausführen)
