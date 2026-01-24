@@ -21,7 +21,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Auswertung](Playtest-Auswertung)
 4. **User Dokumentation**
    * [Systemanforderungen (WIP)](Systemanforderungen)
-   * [Setup](Setup)
+   * [Installation](Installation)
    * [Erste Schritte (WIP)](Erste-Schritte)
    * [Features & Workflows (WIP)](Features-&-Workflows)
    * [FAQ (WIP)](FAQ)
