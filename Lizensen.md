@@ -5,4 +5,4 @@
 | Web & UI | webview_flutter, cached_network_image, modal_progress_hud_nsn, cupertino_icons | Apache 2.0 / MIT |
 | Multimedia & Games | flame, audioplayers, image, video_player (transitiv) | MIT |
 | Daten & Logik | intl, http, shared_preferences, sqflite, rxdart, uuid | BSD-3 / MIT |
-| Echtzeit-Kommunik. | flutter_webrtc, zego_express_engine, zego_zim | MIT / Propr. |
+| Video & Audio | flutter_webrtc  | MIT |
