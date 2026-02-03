@@ -1,10 +1,10 @@
 ## 4.1 Erste Schritte Quick-Start
 
 ### Account
-- Registrierung mit einer gueltigen E-Mail-Adresse
+- Registrierung mit einer gültigen E-Mail-Adresse
 
 ### Profil
-- Hochladen eines Profilbildes im `ProfileScreen`, damit dich andere Nutzer erkennen koennen
+- Hochladen eines Profilbildes im `ProfileScreen`, damit dich andere Nutzer erkennen können
 
 ### Suche
 - Wechsel zu **People**
