@@ -4,6 +4,6 @@
 
 Dieses Projekt wurde unter Zuhilfenahme von KI-Tools (ChatGPT/Gemini) entwickelt.
 
-KI-Einsatz: Generierung von UI-Boilerplate, Optimierung der asynchronen Darkmode-Logik und Fehlerbehebung bei Firebase-Streams.
+KI-Einsatz: Generierung und Hilfestellung bei Problemen im Code und zum Refactoring
 
 Code-Quellen: Basierend auf modernen Flutter-Architekturen und dem Firebase-Core-Dokumentations-Standard.
