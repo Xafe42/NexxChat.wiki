@@ -28,7 +28,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 5. **Entwickler Dokumentation**
    * [Was wird benötigt](Was-wird-benötigt)
    * [Einrichten](Einrichten)
-   * [Projektstruktur (WIP)](Projektstruktur)
+   * [Projektstruktur (Projektstruktur)
    * [Tests ausführen (WIP)](Tests ausführen)
    * [API Dokumentation (WIP)](API-Dokumentation)
    * [Deployment (WIP)](Deployment)
