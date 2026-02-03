@@ -1,4 +1,4 @@
-## 4.1 Erste Schritte Quick-Start
+## Erste Schritte Quick-Start
 
 ### Account
 - Registrierung mit einer gültigen E-Mail-Adresse
