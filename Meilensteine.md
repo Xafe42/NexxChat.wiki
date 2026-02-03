@@ -7,4 +7,4 @@
 | M3: Media & Calls | Multimedia-Integration | Firebase Storage für Bildupload; HD-Video- und Audioanrufe via ZegoCloud inkl. Overlay-Signalisierung bei eingehenden Anrufen |
 | M4: Intelligence | KI-Assistenz (NexxAI) | Anbindung der Google Gemini API; Logik für `/ai` Befehle, Ausgabe als interaktive Chat-Nachrichtenblasen |
 | M5: Ecosystem | Interaktive Mini-Apps | Slash-Command-System; Mini-Apps wie Event-Planer und voll spielbares Tetris mit Highscore-Sharing |
-| M6: UX & Polishing | Modernisierung & Finis
+| M6: UX & Polishing | Modernisierung & Finish | Dynamischer Darkmode-Switch; Wischgesten (PageView) für schnellen Screen-Wechsel; Performance-Optimierung |
