@@ -1,15 +1,15 @@
-NexxChat nutzt externe Schnittstellen für erweiterte Funktionen:
+## API Dokumentation
 
-Google Gemini API: * Endpoint: v1beta/models/gemini-2.5-flash
+NexxChat nutzt externe Schnittstellen zur Erweiterung der Kernfunktionalitaet der Anwendung.
 
-Funktion: Verarbeitet /ai Commands und liefert kontextbezogene Antworten direkt im Chat-Stream.
+### Google Gemini API
+- **Endpoint:** `v1beta/models/gemini-2.5-flash`
+- **Funktion:** Verarbeitung von `/ai` Commands und Bereitstellung kontextbezogener Antworten direkt im Chat-Stream
 
-ZegoCloud SDK:
+### ZegoCloud SDK
+- **Status:** Frueher verwendet
+- **Dienst:** RTC Real-Time Communication
+- **Funktion:** Video- und Audio-Streams sowie Anrufsignalisierung ueber ein Calling-Overlay
 
-Dienst: RTC (Real-Time Communication).
-
-Nutzung: Handhabt Video- und Audio-Streams sowie die Anrufsignalisierung (Calling Overlay).
-
-Pollinations AI:
-
-Funktion: Generierung von KI-Bildern direkt aus dem Chat-Interface heraus.
+### Pollinations AI
+- **Funktion:** Generierung von KI-Bildern direkt aus dem Chat-Interface heraus
