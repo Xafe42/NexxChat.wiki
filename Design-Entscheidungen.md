@@ -1,6 +1,6 @@
 ## Design-Philosophie: Schlichtheit & Freiheit
 
-NexxChat wurde so entwickelt, dass die App trotz vieler Funktionen (KI, Games, Calls) uebersichtlich bleibt.  
+NexxChat wurde so entwickelt, dass die App trotz vieler Funktionen (KI, Games, Calls) übersichtlich bleibt.  
 Der Nutzer soll sich nicht an die App anpassen müssen, sondern die App an seine Vorlieben.
 
 | Prinzip | Fokus | Praktische Umsetzung |
