@@ -15,7 +15,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Design Entscheidungen](Design-Entscheidungen)
    * [Lizensen](Lizensen)
 3. **Prozess**
-   * [Meilensteine (WIP)](Meilensteine)
+   * [Meilensteine](Meilensteine)
    * [Protokolle](Protokolle)
    * [Playtest](Playtest)
    * [Auswertung](Playtest-Auswertung)
