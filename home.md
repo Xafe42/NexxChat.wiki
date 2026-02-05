@@ -30,7 +30,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Einrichten](Einrichten)
    * [Projektstruktur](Projektstruktur)
    * [Tests ausführen (WIP)](Tests ausführen)
-   * [API Dokumentation (WIP)](API-Dokumentation)
+   * [API Dokumentation](API-Dokumentation)
    * [Deployment (WIP)](Deployment)
 
 
