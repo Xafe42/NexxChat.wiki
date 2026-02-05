@@ -22,8 +22,8 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 4. **User Dokumentation**
    * [Systemanforderungen](Systemanforderungen)
    * [Installation](Installation)
-   * [Erste Schritte (WIP)](Erste-Schritte)
-   * [Features & Workflows (WIP)](Features-&-Workflows)
+   * [Erste Schritte](Erste-Schritte)
+   * [Features & Workflows](Features-&-Workflows)
    * [FAQ](FAQ)
 5. **Entwickler Dokumentation**
    * [Was wird benötigt](Was-wird-benötigt)
