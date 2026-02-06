@@ -1,33 +1,39 @@
 
-
 ### Repository klonen
 
 ```bash
 git clone <repo-url>
 cd nexxchat
 
--------
 
-### Dependencies
+⸻
+
+Dependencies installieren
+
 flutter pub get
- 
--------
 
-### Firebase konfigurieren 
 
-google-services.json
-GoogleService-Info.plist
+⸻
 
--------
+Firebase konfigurieren
 
-### Clound Functions 
+Folgende Dateien hinzufügen:
+	•	google-services.json (Android)
+	•	GoogleService-Info.plist (iOS)
+
+⸻
+
+Cloud Functions installieren
 
 cd functions
-nmp install
+npm install
 
--------
-### Start
+
+⸻
+
+App starten
 
 flutter clean
 flutter pub get
 flutter run
+
