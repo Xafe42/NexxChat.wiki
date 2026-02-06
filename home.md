@@ -6,11 +6,15 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 ## Inhaltsverzeichnis
 
 1. **Projektbeschreibung**
+   * [Prerequisites]
+   * [Prerequisites]
+   * [[Prerequisites]
+2. **Developer-Dokumentation**
    * [Das Team](Team-Struktur-Rollenverteilung)
    * [Links & Zugänge](Links-&-Zugänge)
    * [Quellen & AI-Disclaimer](Quellen-&-AI-Disclaimer)
 2. **Architektur & Design**
-   * [Datenmodell](Datenmodell)
+3. * 
    * [Tech Stack](Tech-Stack)
    * [Anwendungsstruktur](Anwendungsstruktur)
    * [Design Entscheidungen](Design-Entscheidungen)
