@@ -8,14 +8,14 @@ cd nexxchat
 
 ⸻
 
-Dependencies installieren
+### Dependencies installieren
 
 flutter pub get
 
 
 ⸻
 
-Firebase konfigurieren
+### Firebase konfigurieren
 
 Folgende Dateien hinzufügen:
 	•	google-services.json (Android)
@@ -23,7 +23,7 @@ Folgende Dateien hinzufügen:
 
 ⸻
 
-Cloud Functions installieren
+### Cloud Functions installieren
 
 cd functions
 npm install
@@ -31,7 +31,7 @@ npm install
 
 ⸻
 
-App starten
+### App starten
 
 flutter clean
 flutter pub get
