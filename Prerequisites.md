@@ -1,4 +1,4 @@
-## 2.1 Prerequisites
+## Prerequisites
 
 ###  Pflichtsoftware
 
