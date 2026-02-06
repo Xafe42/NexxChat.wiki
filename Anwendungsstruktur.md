@@ -24,6 +24,14 @@
     - services/
       - chat_service.dart
       - chat_theme.dart
+      - notification_settings.dart
+    - widget/ui
+      - banner_service.dart
+      - in_app_banner.dart
+    - Call_listner.dart.dart
+    - chat_open_tracker.dart
+    - navigation.dart
+    
   - Screens/
     - chat_home_screen.dart
     - chat_screen.dart
@@ -41,6 +49,8 @@
     - support_bot_screen.dart
     - TetristFullScreenPage.dart
     - welcome_screen.dart
+  - theme 
+    - chat_theme.dart
   - widgets/
     - ai_huggingface.dart
     - ai_preview.dart
