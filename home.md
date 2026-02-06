@@ -19,10 +19,9 @@ Entwicklung einer plattformübergreifenden Chat-Anwendung (Mobile/Android priori
 * [2.1 Prerequisites](Prerequisites)
 * [2.2 Setup & Build](Setup-&-Build)
 * [2.3 Projektstruktur](Projektstruktur)
-* [2.4 Tests ausführen](Tests-ausführen)
-* [2.5 API-Dokumentation](API-Dokumentation)
-* [2.6 Deployment](Deployment)
-* [2.7 Known Issues](Known-Issues)
+* [2.4 API-Dokumentation](API-Dokumentation)
+* [2.5 Deployment](Deployment)
+
 
 ---
 
