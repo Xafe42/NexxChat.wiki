@@ -10,6 +10,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
    * [Links & Zugänge](Links-&-Zugänge)
    * [Quellen & AI-Disclaimer](Quellen-&-AI-Disclaimer)
 2. **Architektur & Design**
+   * [Datenmodell](Datenmodell)
    * [Tech Stack](Tech-Stack)
    * [Anwendungsstruktur](Anwendungsstruktur)
    * [Design Entscheidungen](Design-Entscheidungen)
