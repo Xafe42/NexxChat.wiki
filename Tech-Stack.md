@@ -12,4 +12,4 @@
 | **Versionsverwaltung**          | **GitLab** (Hochschule)                                                             | Code-Verwaltung, CI/CD Pipelines, Boards.                                       |
 | **Entwicklungsumgebung**        | **Visual Studio Code**                                      | Primäre Entwicklungsumgebungen für Flutter.                                     |
 | **Emulation / Debugging**       | **Android Studio Emulator**                                                         | Zum Testen, Profilen und Debuggen.                                              |
-| **Kommunikation**       | **FCM, WebRTC **                                                         | Notification , Video Audio Call.
+| **Kommunikation**       | **FCM, WebRTC**                                                         | Notification , Video Audio Call.
