@@ -7,8 +7,13 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 
 1. **Projektbeschreibung**
    * [Prerequisites](Prerequisites)
-   * [Prerequisites]
-   * [[Prerequisites]
+   * [Prerequisites]Prerequisites)
+   * [[Prerequisites]Prerequisites)
+   * [[Prerequisites]Prerequisites)
+   * [[Prerequisites]Prerequisites)
+   * [[Prerequisites]Prerequisites)
+   * [[Prerequisites]Prerequisites)
+  
 2. **Developer-Dokumentation**
    * [Das Team](Team-Struktur-Rollenverteilung)
    * [Links & Zugänge](Links-&-Zugänge)
