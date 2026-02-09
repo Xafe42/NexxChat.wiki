@@ -17,3 +17,7 @@ NexxChat nutzt externe Schnittstellen zur Erweiterung der Kernfunktionalitaet de
 
 ### Pollinations AI
 - **Funktion:** Generierung von KI-Bildern direkt aus dem Chat-Interface heraus
+
+### AI Call Gemini
+- **Funktion:** Unterhaltung und Hilfe bei Problemen oder anderen Anliegen
+
