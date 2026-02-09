@@ -1,5 +1,7 @@
 # Android Studio NDK 28.2.13676358 installieren
 
+*Wird benötigt, um AI-Call zu benutzen*
+
 ## Android Studio öffnen
 Starte Android Studio und öffne dein Projekt.
 
