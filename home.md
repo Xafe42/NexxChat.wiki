@@ -22,6 +22,7 @@ Mobile-First Kommunikationsplattform mit integrierten Mini-Apps. Entwicklung ein
 4. **User Dokumentation**
    * [Systemanforderungen](Systemanforderungen)
    * [Installation](Installation)
+   * [Setup AI Call](Setup AI Call)
    * [Erste Schritte](Erste-Schritte)
    * [Features & Workflows](Features-&-Workflows)
    * [FAQ](FAQ)
